@@ -30,4 +30,4 @@ permalink: /rudra-ji
 
 **Статья** его ученика с изложением его взглядов на методику научных исследований:
 
-https://disk.yandex.ru/i/b4-HzEr8rRrXQg 
+<https://disk.yandex.ru/i/b4-HzEr8rRrXQg>
