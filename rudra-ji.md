@@ -1,5 +1,5 @@
 ---
-title: Встреча с учителями
+title: "Встреча с учителями"
 layout: page
 permalink: /rudra-ji
 --- 
